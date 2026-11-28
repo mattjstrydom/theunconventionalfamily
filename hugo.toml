@@ -1,9 +1,11 @@
-﻿baseURL = "https://theunconventionalfamily.com/"
+baseURL = "https://theunconventionalfamily.com/"
 locale = "en-US"
 title = "The Unconventional Family"
 theme = "tuf"
-paginate = 6
 enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 6
 
 [permalinks]
   posts = "/:slug/"
