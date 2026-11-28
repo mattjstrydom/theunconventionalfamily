@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: mattjstrydom/theunconventionalfamily
+  branch: master
+  # Origin of the Worker that hosts /api/auth (src/index.js). This is the workers.dev
+  # address for now. CHANGE IT (and the GitHub OAuth app's callback URL) when the site
+  # moves to theunconventionalfamily.com.
+  base_url: https://theunconventionalfamily.closedlogic.workers.dev
+  auth_endpoint: api/auth
+
+media_folder: static/images
+public_folder: /images
+
+# Existing content is YAML front matter between --- lines. Keys that are not listed
+# below (url, lastmod, ...) are kept as they are by Sveltia CMS when an entry is saved.
+collections:
+  - name: posts
+    label: Posts
+    label_singular: Post
+    folder: content/posts
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    slug: '{{slug}}'
+    summary: '{{title}}'
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, type: date }
+      - { name: description, label: Description, widget: text, required: false }
+      - { name: author, label: Author, widget: string, default: Matt, required: false }
+      - { name: categories, label: Categories, widget: list, required: false }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: featured_image, label: Featured image, widget: image, required: false }
+      - { name: body, label: Body, widget: markdown }
+
+  - name: pages
+    label: Pages
+    label_singular: Page
+    # Only the .md files directly in content/ (no subfolders such as content/posts).
+    folder: content
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    slug: '{{slug}}'
+    summary: '{{title}}'
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: description, label: Description, widget: text, required: false }
+      - { name: featured_image, label: Featured image, widget: image, required: false }
+      - { name: noindex, label: Hide from search engines (noindex), widget: boolean, default: false, required: false }
+      - { name: body, label: Body, widget: markdown }
