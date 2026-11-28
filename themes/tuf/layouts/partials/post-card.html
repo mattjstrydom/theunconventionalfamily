@@ -1,0 +1,21 @@
+<article class="post-card">
+  {{ if .Params.featured_image }}
+  <div class="post-card__image">
+    <a href="{{ .RelPermalink }}">
+      <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" loading="lazy" width="780" height="520">
+    </a>
+  </div>
+  {{ end }}
+  {{ with .Params.categories }}
+  <div class="post-card__cats">
+    {{ range $i, $cat := . }}{{ if $i }}<span>&#183;</span>{{ end }}<a href="/category/{{ $cat | urlize }}/">{{ $cat }}</a>{{ end }}
+  </div>
+  {{ end }}
+  <h2 class="post-card__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <div class="post-card__meta">
+    {{ .PublishDate.Format "January 2, 2006" }}
+    {{ with .Params.author }} &middot; <a href="/authors/{{ . | urlize }}/">{{ . }}</a>{{ end }}
+  </div>
+  <div class="post-card__excerpt">{{ .Summary | plainify | truncate 200 }}</div>
+  <a class="read-more" href="{{ .RelPermalink }}">Read More &rarr;</a>
+</article>

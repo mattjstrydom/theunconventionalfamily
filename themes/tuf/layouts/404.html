@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body class="penci-body-boxed">
+<div class="site-wrapper">
+{{ partial "header.html" . }}
+<main>
+<div class="page-content">
+  <div class="main-col">
+    <div class="not-found">
+      <h1>404</h1>
+      <h2>OOPS! Page you're looking for doesn't exist.</h2>
+      <p>Head to the homepage to find what you're looking for.</p>
+      <a class="btn-home" href="/">Back to Home Page</a>
+      <div class="top-posts-404">
+        <h3 class="section-title" style="margin-top:30px;">Top Posts</h3>
+        <ul>
+          {{ range .Site.Params.topPosts }}
+          <li><a href="{{ .url }}">{{ .title }}</a></li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+</main>
+{{ partial "footer.html" . }}
+</div>
+</body>
+</html>

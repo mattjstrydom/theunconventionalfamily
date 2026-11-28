@@ -1,0 +1,40 @@
+﻿baseURL = "https://theunconventionalfamily.com/"
+locale = "en-US"
+title = "The Unconventional Family"
+theme = "tuf"
+paginate = 6
+enableRobotsTXT = true
+
+[permalinks]
+  posts = "/:slug/"
+
+[params]
+  description = "A not so \"normal\" family's journey to live an extraordinary life!"
+  tagline = "A not so \"normal\" family's journey to live an extraordinary life!"
+  email = "hello@theunconventionalfamily.com"
+  facebook = "https://www.facebook.com/theunconventionalfamily/"
+  instagram = "https://www.instagram.com/unconventionalfamily/"
+  youtube = "https://www.youtube.com/channel/UCcOUOWIH8YckCi1tQJALkCA"
+  topPosts = [
+    { title = "Jenny's SouthWest Spice (Rub) Mix Recipe", url = "/jennys-southwest-spice-rub-mix-recipe/" },
+    { title = "Why we love House Sitting", url = "/why-we-love-house-sitting/" },
+    { title = "Interview on The Morning Show on East Coast FM...", url = "/interview-the-morning-show-east-coast-fm-ireland/" },
+    { title = "Mirepoix Market â€“ One of the must do...", url = "/mirepoix-market-south-france/" },
+    { title = "Slow travel and the secret bread", url = "/slow-travel-and-secret-bread/" },
+  ]
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  author = "authors"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]

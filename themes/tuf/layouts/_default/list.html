@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="page-content">
+  <div class="main-col">
+    <div class="archive-header">
+      <h1 class="archive-title">{{ .Title }}</h1>
+    </div>
+    {{ range .Paginator.Pages }}
+      {{ partial "post-card.html" . }}
+    {{ end }}
+    {{ template "_internal/pagination.html" . }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

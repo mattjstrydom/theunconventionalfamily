@@ -1,0 +1,7 @@
+# HTTP → HTTPS (Cloudflare handles this natively, but explicit for clarity)
+# www → apex (set in Cloudflare DNS as well)
+https://www.theunconventionalfamily.com/* https://theunconventionalfamily.com/:splat 301
+
+# WordPress alias redirects
+/spinabifidaguide   /spina-bifida-guide-for-new-parents/   301
+/spinabifidaguide/  /spina-bifida-guide-for-new-parents/   301

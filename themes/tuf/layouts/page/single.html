@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="page-content">
+  <div class="main-col">
+    {{ partial "breadcrumb.html" . }}
+    <article class="page-single">
+      <h1 class="page-title">{{ .Title }}</h1>
+      <div class="entry-content">
+        {{ .Content }}
+      </div>
+    </article>
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

@@ -1,0 +1,58 @@
+{{ define "main" }}
+<div class="page-content">
+  <div class="main-col">
+    {{ partial "breadcrumb.html" . }}
+    <article class="post-single">
+      <header class="post-header">
+        {{ with .Params.categories }}
+        <div class="post-cats">
+          {{ range $i, $cat := . }}{{ if $i }}<span>&#183;</span>{{ end }}<a href="/category/{{ $cat | urlize }}/">{{ $cat }}</a>{{ end }}
+        </div>
+        {{ end }}
+        <h1 class="post-title">{{ .Title }}</h1>
+        <div class="post-meta">
+          {{ if not .PublishDate.IsZero }}{{ .PublishDate.Format "January 2, 2006" }}{{ end }}
+          {{ with .Params.author }} &middot; <a href="/authors/{{ . | urlize }}/">{{ . }}</a>{{ end }}
+        </div>
+      </header>
+      {{ if .Params.featured_image }}
+      <div class="post-feature">
+        <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" width="780" height="520" loading="eager">
+      </div>
+      {{ end }}
+      <div class="entry-content">
+        {{ .Content }}
+      </div>
+      {{ with .Params.tags }}
+      <div class="post-tags">
+        <span class="post-tags__label">Tags:</span>
+        {{ range . }}<a href="/tags/{{ . | urlize }}/">{{ . }}</a>{{ end }}
+      </div>
+      {{ end }}
+      <div class="post-share">
+        <a class="share-btn share-btn--fb" href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}" rel="noopener" target="_blank">Facebook</a>
+        <a class="share-btn share-btn--tw" href="https://twitter.com/intent/tweet?url={{ .Permalink | urlquery }}&text={{ .Title | urlquery }}" rel="noopener" target="_blank">Twitter</a>
+        <a class="share-btn share-btn--pin" href="https://pinterest.com/pin/create/button/?url={{ .Permalink | urlquery }}&description={{ .Title | urlquery }}" rel="noopener" target="_blank">Pinterest</a>
+      </div>
+    </article>
+
+    {{ $related := .Site.RegularPages.Related . | first 3 }}
+    {{ with $related }}
+    <div class="related-posts">
+      <h3 class="section-title" style="text-transform:uppercase;letter-spacing:1px;">You May Also Like</h3>
+      <div class="related-posts__grid">
+        {{ range . }}
+        <div>
+          {{ if .Params.featured_image }}
+          <a href="{{ .RelPermalink }}"><img src="{{ .Params.featured_image }}" alt="{{ .Title }}" loading="lazy" width="250" height="167"></a>
+          {{ end }}
+          <p class="related-post__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}
