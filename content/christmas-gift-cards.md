@@ -1,7 +1,7 @@
 ﻿---
 title: Christmas Gift Cards
 lastmod: 2020-11-17
-featured_image: /images/6-Christmas-Gift-Tags-186x300.png
+featured_image: /images/6-Christmas-Gift-Tags.png
 layout: page
 ---
 

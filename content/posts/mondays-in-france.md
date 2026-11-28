@@ -24,7 +24,7 @@ We arrived to our first house sit on a Sunday afternoon and, full of excitement,
 At first we were frustrated because we’ve become used to a convenience lifestyle, at all cost. But soon I realised that the French might be on to something. They mostly only eat what’s in season, they are fanatical about avoiding waste (anything from recycling their garbage to selling or giving away their used items) and they won’t let life rush them.
 We can all take a leaf from this book and dial back our lives to a more manageable, healthy pace.
 [france](https://theunconventionalfamily.com/tag/france/)[french lifestyle](https://theunconventionalfamily.com/tag/french-lifestyle/)[mondays in france](https://theunconventionalfamily.com/tag/mondays-in-france/)[slower pace](https://theunconventionalfamily.com/tag/slower-pace/)
-![](https://theunconventionalfamily.com/wp-content/uploads/2018/06/PerfectFrenchTown-3-150x150.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2018/06/PerfectFrenchTown-3.jpg)
 ##### About the perfect little French town
 [The Best Travel Headphones for Kids](https://theunconventionalfamily.com/best-kids-travel-headphones/)
 ##### The best travel headphones for kids

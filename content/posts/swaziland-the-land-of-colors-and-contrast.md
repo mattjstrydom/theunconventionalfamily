@@ -51,7 +51,7 @@ Swaziland is known for its friendly and joyfull people and we saw a good example
 [embed] https://gfycat.com/ifr/spottedseriousbream
 We’ve been all over the world and have experienced loads of different countries and cultures. For us Swaziland stands out as the country of **Contrast and Color**.
 [family](https://theunconventionalfamily.com/tag/family/)[swaziland](https://theunconventionalfamily.com/tag/swaziland/)[travel](https://theunconventionalfamily.com/tag/travel/)
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/08/Greece-150x150.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/08/Greece.jpg)
 ##### Travelling together – and apart!
 [Kaapsche Hoop](https://theunconventionalfamily.com/kaapsche-hoop/)
 ##### Kaapsche Hoop

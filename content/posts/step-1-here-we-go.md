@@ -22,7 +22,7 @@ All the staff were very helpful but there were very few smiles around. Can’t s
 If all goes to plan we all should have valid passports with recognizable photos by the end of July.
 We’ll continue to share our planning process and would love for you to join our mailing list so we can keep you up to date. Please also join us on Social Media and share to all your friends.
 [family time](https://theunconventionalfamily.com/tag/family-time/)[first step](https://theunconventionalfamily.com/tag/first-step/)[travel admin](https://theunconventionalfamily.com/tag/travel-admin/)
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/08/Greece-150x150.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/08/Greece.jpg)
 ##### Travelling together – and apart!
 #### Related Articles
 ### [Travelling together – and apart!](https://theunconventionalfamily.com/travelling-together-apart/)

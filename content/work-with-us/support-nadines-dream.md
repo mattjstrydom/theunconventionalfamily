@@ -25,7 +25,7 @@ layout: page
 - [Family Work Life](https://theunconventionalfamily.com/category/family-work-life/)
 - [Work with Us](https://theunconventionalfamily.com/work-with-us/)
 [Home](https://theunconventionalfamily.com/) [Work with Us](https://theunconventionalfamily.com/work-with-us/) Get Nadine Going
-![](https://theunconventionalfamily.com/wp-content/uploads/2018/04/GetNadineGoing-1170x780.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2018/04/GetNadineGoing.jpg)
 Nadine is 20 years old and from our home town and church in Nelspruit, South Africa. She has been assisting us for the past 8 months.
 We (The Strydom family), also known as [The Unconventional Family](https://www.youcaring.com/external-link.htm?target=https-#--_--_-theunconventionalfamily.com-_-), are a special needs family with a purpose. We have a 7 year old daughter, Anika, who was born with Spina Bifida and is a wheelchair user. We also lost a daughter named Esti to a severe heart condition. Our 3rd child is a healthy, busy 2 year old boy named Reuben.
 Nadine forms a key part of our support structure by helping out with the kids in general, including helping us to take care of Anika’s special needs and Anika’s home schooling assistance, while we, Matt (Tertius) and Annel, can focus parts of our day on running our business online, which in turn enables us to share our story of hope.

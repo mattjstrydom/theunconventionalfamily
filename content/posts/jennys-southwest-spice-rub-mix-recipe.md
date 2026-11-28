@@ -16,7 +16,7 @@ When Jenny returned after their trip, we thanked her for the lovely mix and shar
 While we were at the next house sit, 700 miles away in Georgia, a package arrived. Jenny sent us a batch of her spice mix and the recipe to share!
 **Give it a try and let us know if you like it!**
 ## Jenny's South Western Spice Mix
-![](https://theunconventionalfamily.com/wp-content/uploads/2019/11/JennysSpiceRub-150x150.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2019/11/JennysSpiceRub.jpg)
 [Print This](#)
 Prep Time: 10 Minutes
 ### Ingredients

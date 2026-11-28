@@ -26,9 +26,9 @@ We’ve got 4 x house-sits (staying in someone’s home and looking after the ho
 Please follow and share our blog below, as we would love to share our adventures, challenges, wins and losses with you. (We pinky promise not to spam you!)
 [adventure](https://theunconventionalfamily.com/tag/adventure/)[belgium](https://theunconventionalfamily.com/tag/belgium/)[family](https://theunconventionalfamily.com/tag/family/)[familytravel](https://theunconventionalfamily.com/tag/familytravel/)[france](https://theunconventionalfamily.com/tag/france/)[netherlands](https://theunconventionalfamily.com/tag/netherlands/)
 1 comment
-![](https://theunconventionalfamily.com/wp-content/uploads/2018/03/ChasingSummerBlog-150x150.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2018/03/ChasingSummerBlog.jpg)
 ##### We’re chasing summer this year
-![](https://theunconventionalfamily.com/wp-content/uploads/2018/06/PerfectFrenchTown-3-150x150.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2018/06/PerfectFrenchTown-3.jpg)
 ##### About the perfect little French town
 #### Related Articles
 ### [We’re chasing summer this year](https://theunconventionalfamily.com/were-chasing-summer-this-year/)

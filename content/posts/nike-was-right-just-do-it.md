@@ -27,7 +27,7 @@ Click here to download our printable list of [**6 Things we consider when making
 [doitnow](https://theunconventionalfamily.com/tag/doitnow/)[justdoit](https://theunconventionalfamily.com/tag/justdoit/)[make the decision](https://theunconventionalfamily.com/tag/make-the-decision/)[say no to procrastination](https://theunconventionalfamily.com/tag/say-no-to-procrastination/)[theunconventionalfamily](https://theunconventionalfamily.com/tag/theunconventionalfamily/)
 [Burgers, Brews and Breathtaking views](https://theunconventionalfamily.com/burgers-brews-breathtaking-views/)
 ##### Burgers, Brews and Breathtaking views
-![](https://theunconventionalfamily.com/wp-content/uploads/2018/03/ChasingSummerBlog-150x150.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2018/03/ChasingSummerBlog.jpg)
 ##### We’re chasing summer this year
 #### Related Articles
 ### [From sandcastles to snowmen – and the...](https://theunconventionalfamily.com/sandcastles-to-snowmen-south-of-france/)

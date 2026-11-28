@@ -1,7 +1,7 @@
 ﻿---
 title: Redefining the conventional
 lastmod: 2021-02-23
-featured_image: /images/StrydomFamilyAbout-1024x567.jpg
+featured_image: /images/StrydomFamilyAbout.jpg
 layout: page
 ---
 

@@ -31,8 +31,8 @@ Two days ago, Brian made his appearance! We were all very cautious not to put hi
 We’ve had fish, cats, dogs and chickens to pet sit previously, so Brian was definitely the most unconventional pet to date – looking forward to see what we come across next!
 ![](https://theunconventionalfamily.com/wp-content/uploads/2019/01/MHS1-1.jpg)
 ![](https://theunconventionalfamily.com/wp-content/uploads/2019/01/MHS2-1.jpg)
-![](https://theunconventionalfamily.com/wp-content/uploads/2019/01/MHS3-1-1024x673.jpg)
-![](https://theunconventionalfamily.com/wp-content/uploads/2019/01/MHS4-1-1024x519.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2019/01/MHS3-1.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2019/01/MHS4-1.jpg)
 ![](https://theunconventionalfamily.com/wp-content/uploads/2019/01/MHS5-1.jpg)
 [brian](https://theunconventionalfamily.com/tag/brian/)[cats](https://theunconventionalfamily.com/tag/cats/)[dogs](https://theunconventionalfamily.com/tag/dogs/)[garden](https://theunconventionalfamily.com/tag/garden/)[house sit](https://theunconventionalfamily.com/tag/house-sit/)[mauritius](https://theunconventionalfamily.com/tag/mauritius/)[pet sit](https://theunconventionalfamily.com/tag/pet-sit/)[snail](https://theunconventionalfamily.com/tag/snail/)[unconventional](https://theunconventionalfamily.com/tag/unconventional/)
 [5 Ways To Take Home With You when you travel](https://theunconventionalfamily.com/5-ways-take-home-with-you/)

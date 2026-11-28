@@ -33,12 +33,12 @@ After this experience we can safely say that 5 months old was the perfect time t
 - **Communal space:**Whether you have a strong stomach or not, changing a diaper within a few feet from where you’re trying to enjoy your healthy breakfast is not the best idea.
 - **Campsite/Parking Locations:**We found that most campsites are situated outside the city. Even though most of them have public transport close by, it still means you have to take the baby out into the elements and lug the stroller, diaper bag, etc to and onto the nearest public transport. Most campervans are also quite large and finding parking anywhere close the city or attractions can be challenging. The public transport issue then applies again.
 As we’re sitting here, typing these pro’s and con’s we’ve just decided to do another campervan trip……….. This time with a challening 2 year old and a 7 year old in a wheelchair!
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/AnikaLake-585x390.jpg)
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/AnikaSleepingCamper-585x390.jpg)
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperCooking-585x390.jpg)
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperLake-585x390.jpg)
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperParking-585x390.jpg)
-![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperStopSite-585x390.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/AnikaLake.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/AnikaSleepingCamper.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperCooking.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperLake.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperParking.jpg)
+![](https://theunconventionalfamily.com/wp-content/uploads/2017/09/CamperStopSite.jpg)
 [campervan](https://theunconventionalfamily.com/tag/campervan/)[family travel](https://theunconventionalfamily.com/tag/family-travel/)[special needs](https://theunconventionalfamily.com/tag/special-needs/)[travel with baby](https://theunconventionalfamily.com/tag/travel-with-baby/)
 1 comment
 [Kaapsche Hoop](https://theunconventionalfamily.com/kaapsche-hoop/)
