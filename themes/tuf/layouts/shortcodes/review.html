@@ -1,0 +1,7 @@
+{{- $stay := .Get "stay" -}}
+{{- $source := .Get "source" -}}
+<blockquote class="tuf-review">
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+{{ with $stay }}<p class="tuf-review__stay">{{ . }}</p>{{ end }}
+{{ with $source }}<p class="tuf-review__source"><strong><em>{{ . }}</em></strong></p>{{ end }}
+</blockquote>

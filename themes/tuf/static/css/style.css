@@ -597,3 +597,36 @@ h1, h2, h3, h4, h5, h6 { font-family: 'Open Sans', Arial, sans-serif; color: var
   .related-posts__grid { grid-template-columns: 1fr; }
   .post-share { flex-wrap: wrap; }
 }
+
+/* ── Rebuilt page components (replacing old WPBakery/Divi/WPForms output) ── */
+.tuf-btn-wrap { text-align: center; margin: 18px 0 26px; }
+.tuf-btn-wrap--block .tuf-btn { display: block; }
+.tuf-btn {
+  display: inline-block; padding: 14px 28px; font-size: 13px; font-weight: 700;
+  letter-spacing: 1px; text-transform: uppercase; text-decoration: none !important;
+  color: #fff !important; background: #3daab8; border-radius: 3px;
+}
+.tuf-btn:hover { opacity: .88; }
+.tuf-btn--danger { background: #e54028; }
+.tuf-btn--pink { background: #dd3366; }
+.tuf-btn--turquoise { background: #00c1cf; }
+.tuf-btn--info { background: #5aa1e3; }
+.tuf-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin: 20px 0; align-items: start; }
+@media (max-width: 700px) { .tuf-columns { grid-template-columns: 1fr; } }
+.tuf-centre { text-align: center; }
+.entry-content hr.tuf-sep { width: 50%; margin: 10px 0 18px; border: 0; border-top: 1px solid var(--border); }
+.entry-content hr.tuf-sep--full { width: 100%; margin: 30px 0; }
+.tuf-review { border-left: 3px solid #3daab8; margin: 0 0 26px; padding: 4px 0 4px 18px; }
+.tuf-review p { margin-bottom: 8px; }
+.tuf-review__stay { font-size: 13px; color: var(--muted); }
+.tuf-notice { border: 1px solid var(--border); background: #f7f7f7; padding: 16px 20px; margin: 20px 0; }
+.tuf-notice p:last-child { margin-bottom: 0; }
+.tuf-form fieldset { border: 0; padding: 0; margin: 0 0 6px; }
+.tuf-form legend { font-size: 13px; font-weight: 600; margin-bottom: 4px; padding: 0; }
+.tuf-form .tuf-form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tuf-form .sublabel { font-weight: 400; font-size: 12px; color: var(--muted); margin-top: -10px; margin-bottom: 12px; }
+.tuf-form .req { color: #e54028; }
+.tuf-form select { width: 100%; border: 1px solid var(--border); padding: 13px 16px; font-size: 13px; font-family: inherit; margin-bottom: 14px; background: #fff; }
+.tuf-form button[disabled] { opacity: .6; cursor: not-allowed; }
+.tuf-form__note { font-size: 13px; color: var(--muted); margin-top: 10px; }
+.tuf-img-centre { display: block; margin: 0 auto 20px; max-width: 100%; height: auto; }

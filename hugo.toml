@@ -21,7 +21,7 @@ enableRobotsTXT = true
     { title = "Jenny's SouthWest Spice (Rub) Mix Recipe", url = "/jennys-southwest-spice-rub-mix-recipe/" },
     { title = "Why we love House Sitting", url = "/why-we-love-house-sitting/" },
     { title = "Interview on The Morning Show on East Coast FM...", url = "/interview-the-morning-show-east-coast-fm-ireland/" },
-    { title = "Mirepoix Market â€“ One of the must do...", url = "/mirepoix-market-south-france/" },
+    { title = "Mirepoix Market – One of the must do...", url = "/mirepoix-market-south-france/" },
     { title = "Slow travel and the secret bread", url = "/slow-travel-and-secret-bread/" },
   ]
 

@@ -1,0 +1,30 @@
+{{- /* Recreates the visible WPForms fields from the old site. There is no form backend on this
+       site yet, so the form is shown but submitting is switched off and visitors are pointed to email. */ -}}
+{{- $kind := .Get "kind" | default "contact" -}}
+{{- $id := .Get "id" | default $kind -}}
+{{- $email := .Site.Params.email -}}
+<form class="contact-form tuf-form" id="form-{{ $id }}" onsubmit="return false;" aria-describedby="form-{{ $id }}-note">
+  <fieldset class="tuf-form__name">
+    <legend>Name <span class="req">*</span></legend>
+    <div class="tuf-form__row">
+      <div><input type="text" id="form-{{ $id }}-first" name="first" required autocomplete="given-name"><label for="form-{{ $id }}-first" class="sublabel">First</label></div>
+      <div><input type="text" id="form-{{ $id }}-last" name="last" required autocomplete="family-name"><label for="form-{{ $id }}-last" class="sublabel">Last</label></div>
+    </div>
+  </fieldset>
+  <label for="form-{{ $id }}-email">Email <span class="req">*</span></label>
+  <input type="email" id="form-{{ $id }}-email" name="email" required autocomplete="email">
+  {{- if eq $kind "guide" }}
+  <label for="form-{{ $id }}-country">Dropdown <span class="req">*</span></label>
+  <select id="form-{{ $id }}-country" name="country" required>
+    <option value="">Choose your country</option>
+    {{- range hugo.Data.countries }}
+    <option>{{ . }}</option>
+    {{- end }}
+  </select>
+  {{- else }}
+  <label for="form-{{ $id }}-message">Comment or Message <span class="req">*</span></label>
+  <textarea id="form-{{ $id }}-message" name="message" required></textarea>
+  {{- end }}
+  <button type="submit" disabled>Submit</button>
+  <p class="tuf-form__note" id="form-{{ $id }}-note">This form isn't connected yet. Please email us at <a href="mailto:{{ $email }}">{{ $email }}</a>.</p>
+</form>

@@ -1,4 +1,19 @@
 {{ define "main" }}
+{{ if eq .Params.layout "page" }}
+{{- /* Section index pages that are really WordPress pages (Work with Us, Spina Bifida guide) render as a normal page. */ -}}
+<div class="page-content">
+  <div class="main-col">
+    {{ partial "breadcrumb.html" . }}
+    <article class="page-single">
+      <h1 class="page-title">{{ .Title }}</h1>
+      <div class="entry-content">
+        {{ .Content }}
+      </div>
+    </article>
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ else }}
 <div class="page-content">
   <div class="main-col">
     <div class="archive-header">
@@ -11,4 +26,5 @@
   </div>
   {{ partial "sidebar.html" . }}
 </div>
+{{ end }}
 {{ end }}

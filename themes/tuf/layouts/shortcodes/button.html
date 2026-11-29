@@ -1,0 +1,5 @@
+{{- $href := .Get "href" -}}
+{{- $label := .Get "label" -}}
+{{- $style := .Get "style" | default "teal" -}}
+{{- $newtab := eq (.Get "newtab") "true" -}}
+<p class="tuf-btn-wrap{{ if eq (.Get "block") "true" }} tuf-btn-wrap--block{{ end }}"><a class="tuf-btn tuf-btn--{{ $style }}" href="{{ $href }}"{{ if $newtab }} target="_blank" rel="noopener"{{ end }}>{{ $label }}</a></p>
