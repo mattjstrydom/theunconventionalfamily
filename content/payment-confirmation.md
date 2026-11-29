@@ -1,7 +1,10 @@
 ---
 title: Payment Confirmation
 noindex: true
+build:
+  list: never
+  render: always
 layout: page
 ---
 
-{{< notice >}}Online payments aren't available on this site at the moment, so there is no payment receipt to show here. If you paid us in the past and need a receipt, please email us at [hello@theunconventionalfamily.com](mailto:hello@theunconventionalfamily.com).{{< /notice >}}
+{{< notice >}}This page is no longer available. If you'd like to get in touch, email us at [hello@theunconventionalfamily.com](mailto:hello@theunconventionalfamily.com).{{< /notice >}}

@@ -2,7 +2,9 @@
 <div class="page-content">
   <div class="main-col">
     <h3 class="section-title">Latest Posts</h3>
-    {{ range .Paginator.Pages }}
+    {{ $posts := where .Site.RegularPages "Section" "posts" }}
+    {{ $paginator := .Paginate $posts }}
+    {{ range $paginator.Pages }}
       {{ partial "post-card.html" . }}
     {{ end }}
     {{ template "_internal/pagination.html" . }}

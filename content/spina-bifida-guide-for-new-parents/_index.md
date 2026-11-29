@@ -5,6 +5,7 @@ description: "Becoming a new Spina Bifida parent can be challenging, especially 
 layout: page
 ---
 
+
 Becoming a new Spina Bifida parent can be challenging, especially during those first few weeks.
 
 We’re Matt and Annél Strydom, parents to Anika (who has Spina Bifida Myelomeningocele L3), Esti (who passed away due to Hypoplastic Left-heart Syndrome) and Reuben.
@@ -17,4 +18,4 @@ We’ve been through ups and downs, and we’ve learnt a lot during the past 7 y
 
 She is such a ray of sunshine and lives life to the fullest!
 
-{{< wpform kind="guide" id="spina-bifida-guide" >}}
+If you'd like to get in touch about the guide, email us at [hello@theunconventionalfamily.com](mailto:hello@theunconventionalfamily.com).

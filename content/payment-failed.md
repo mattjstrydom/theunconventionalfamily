@@ -1,9 +1,10 @@
 ---
 title: Payment Failed
 noindex: true
+build:
+  list: never
+  render: always
 layout: page
 ---
 
-We’re sorry, but your transaction failed to process. Please try again or contact site support.
-
-{{< notice >}}Online payments aren't available on this site at the moment. Please email us at [hello@theunconventionalfamily.com](mailto:hello@theunconventionalfamily.com).{{< /notice >}}
+{{< notice >}}This page is no longer available. If you'd like to get in touch, email us at [hello@theunconventionalfamily.com](mailto:hello@theunconventionalfamily.com).{{< /notice >}}
