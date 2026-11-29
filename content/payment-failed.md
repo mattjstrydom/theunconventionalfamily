@@ -1,7 +1,8 @@
-﻿---
+---
 title: Payment Failed
-layout: page
+draft: true
 noindex: true
+layout: page
 ---
 
 We’re sorry, but your transaction failed to process. Please try again or contact site support.

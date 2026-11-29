@@ -1,5 +1,6 @@
-﻿---
+---
 title: Travel Insurance for Extended or Open Ended Travel
+draft: true
 lastmod: 2017-12-19
 layout: page
 ---

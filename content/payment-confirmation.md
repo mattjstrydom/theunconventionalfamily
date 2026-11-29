@@ -1,7 +1,8 @@
-﻿---
+---
 title: Payment Confirmation
-layout: page
+draft: true
 noindex: true
+layout: page
 ---
 
 Share

@@ -1,5 +1,6 @@
-﻿---
+---
 title: Contact Page
+draft: true
 lastmod: 2018-08-07
 layout: page
 ---

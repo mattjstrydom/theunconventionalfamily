@@ -1,5 +1,6 @@
-﻿---
+---
 title: Google Smart Speaker Giveaway
+draft: true
 lastmod: 2020-11-01
 layout: page
 ---
