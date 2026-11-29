@@ -1,6 +1,5 @@
 ---
 title: Products
-draft: true
 noindex: true
 layout: page
 ---

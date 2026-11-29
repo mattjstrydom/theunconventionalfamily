@@ -1,6 +1,5 @@
 ---
 title: Kaapsche Hoop
-draft: true
 date: 2017-09-20
 author: Matt
 categories:

@@ -1,6 +1,5 @@
 ---
 title: 4 Things not to miss in Mauritius
-draft: true
 date: 2018-12-21
 description: We love Mauritius! We love the people, the vibe and the food. We've put together a short list of 4 things not to miss in Mauritius.
 author: Annél Strydom

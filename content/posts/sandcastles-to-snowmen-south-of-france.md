@@ -1,6 +1,5 @@
 ---
 title: From sandcastles to snowmen - and the friendly pharmacist in the South of France!
-draft: true
 date: 2019-01-29
 description: We went from building sandcastles in Mauritius and a short trip to the sunny South Africa, to building snowmen in the South of France in a matter of days!
 author: Annél Strydom

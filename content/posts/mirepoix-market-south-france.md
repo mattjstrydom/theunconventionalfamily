@@ -1,6 +1,5 @@
 ---
 title: Mirepoix Market - One of the must do things in the South of France
-draft: true
 date: 2019-02-19
 description: Read why Mirepoix Market is one of the must do things in the South of France with its unique setting and the huge variety of food and produce
 author: Matt

@@ -1,6 +1,5 @@
 ---
 title: Newsletter Signup
-draft: true
 noindex: true
 lastmod: 2020-11-13
 layout: page

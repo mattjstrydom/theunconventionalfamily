@@ -1,6 +1,5 @@
 ---
 title: Slow travel and the secret bread
-draft: true
 date: 2019-02-11
 description: The words "Slow Travel" have, until recently, not featured in our vocabulary. Like most people, we jammed in a whole country in 10 days.
 author: Matt

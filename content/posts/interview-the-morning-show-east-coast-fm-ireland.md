@@ -1,6 +1,5 @@
 ---
 title: Interview on The Morning Show on East Coast FM, Ireland
-draft: true
 date: 2019-04-30
 author: Matt
 categories:

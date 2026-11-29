@@ -1,6 +1,5 @@
 ---
 title: Christmas Gift Cards
-draft: true
 featured_image: /images/6-Christmas-Gift-Tags.png
 lastmod: 2020-11-17
 layout: page

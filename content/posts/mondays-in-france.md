@@ -1,6 +1,5 @@
 ---
 title: Mondays in France
-draft: true
 date: 2018-06-25
 description: A new (old) experience for us is Mondays in France. I remember when I was young how shops in our town would close for lunch every day
 author: Matt

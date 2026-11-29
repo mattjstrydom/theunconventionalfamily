@@ -1,6 +1,5 @@
 ---
 title: Nike was right, just do it!
-draft: true
 date: 2018-02-02
 description: If there's one thing we've learnt in the last 7 years, it's that Nike was right, just do it!
 author: Matt

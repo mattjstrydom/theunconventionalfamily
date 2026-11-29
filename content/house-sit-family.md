@@ -1,6 +1,5 @@
 ---
 title: House Sit Family
-draft: true
 featured_image: /images/BelgiumHouseSit-1.jpg
 lastmod: 2020-11-04
 layout: page

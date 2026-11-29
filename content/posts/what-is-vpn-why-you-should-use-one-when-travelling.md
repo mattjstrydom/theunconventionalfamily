@@ -1,6 +1,5 @@
 ---
 title: What is a VPN and why you should use one when travelling
-draft: true
 date: 2018-07-23
 description: With travelling becoming more and more accessible, the need to use a good VPN service while you're travelling is more important than ever.
 author: Matt

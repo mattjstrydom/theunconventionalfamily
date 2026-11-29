@@ -1,6 +1,5 @@
 ---
 title: Redefining the conventional
-draft: true
 featured_image: /images/StrydomFamilyAbout.jpg
 lastmod: 2021-02-23
 layout: page

@@ -1,6 +1,5 @@
 ---
 title: House Sitting
-draft: true
 lastmod: 2020-05-12
 layout: page
 ---

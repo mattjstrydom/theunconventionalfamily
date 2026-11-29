@@ -1,6 +1,5 @@
 ---
 title: Checkout-Result
-draft: true
 noindex: true
 layout: page
 ---

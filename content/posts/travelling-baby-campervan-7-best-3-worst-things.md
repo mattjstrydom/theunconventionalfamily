@@ -1,6 +1,5 @@
 ---
 title: Travelling with a baby in a campervan - the 7 best and 3 worst things.
-draft: true
 date: 2017-09-21
 description: When our daughter, Anika, was 5 months old, we decided that the time was right to travel from Africa to Europe, rent a campervan and explore Austria, Switzerland and Germany.
 author: Matt

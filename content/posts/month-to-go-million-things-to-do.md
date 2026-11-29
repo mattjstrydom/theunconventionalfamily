@@ -1,6 +1,5 @@
 ---
 title: A month to go and a million things to do
-draft: true
 date: 2018-05-14
 description: After years of dreaming and months of planning, the time has come where we only have a month to go and a million things to do before our next adventure starts! In mid June we'll be off to Europe for 3 months.
 author: Matt

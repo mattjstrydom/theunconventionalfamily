@@ -1,6 +1,5 @@
 ---
 title: Our South African Camper Holiday
-draft: true
 date: 2018-08-02
 description: We recently hit the road again for a short camper holiday, this time it was a South African Camper Holiday.
 author: Matt

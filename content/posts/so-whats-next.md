@@ -1,6 +1,5 @@
 ---
 title: So what's next?
-draft: true
 date: 2018-10-25
 description: We're back from our 3 month trip to Europe, so what's next?
 author: Matt

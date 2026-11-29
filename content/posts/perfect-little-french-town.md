@@ -1,6 +1,5 @@
 ---
 title: About the perfect little French town
-draft: true
 date: 2018-06-21
 description: When we started planning our trip to Europe, Annél and I had this romantic idea about France. We dreamed about the perfect little french town, where nobody speaks anything but French
 author: Matt

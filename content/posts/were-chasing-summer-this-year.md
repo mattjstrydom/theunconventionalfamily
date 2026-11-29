@@ -1,6 +1,5 @@
 ---
 title: We're chasing summer this year
-draft: true
 date: 2018-03-25
 description: You would think that after a scorching Lowveld summer in Nelspruit we would be heading to somewhere with snow. You would be wrong. Sticking with our "unconventionalility" we are chasing summer this year!
 author: Matt

@@ -1,6 +1,5 @@
 ---
 title: Travelling together - and apart!
-draft: true
 date: 2017-08-13
 description: Recently, we've decided that we want to make a change - a rather big one - and start to travel more as a family.
 author: Annél Strydom

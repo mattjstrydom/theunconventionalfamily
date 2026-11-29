@@ -1,6 +1,5 @@
 ---
 title: East Coast FM
-draft: true
 lastmod: 2019-04-28
 layout: page
 ---

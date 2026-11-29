@@ -1,6 +1,5 @@
 ---
 title: Our most unconventional "pet sit" so far!
-draft: true
 date: 2019-01-05
 description: Our latest house sit included looking after two dogs and two cats but also the most unconventional pet so far!
 author: Annél Strydom

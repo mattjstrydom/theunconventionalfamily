@@ -1,6 +1,5 @@
 ---
 title: Burgers, Brews and Breathtaking views
-draft: true
 date: 2018-01-11
 author: Matt
 categories:

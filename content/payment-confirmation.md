@@ -1,6 +1,5 @@
 ---
 title: Payment Confirmation
-draft: true
 noindex: true
 layout: page
 ---

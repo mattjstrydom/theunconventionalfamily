@@ -1,6 +1,5 @@
 ---
 title: Step 1 - here we go!
-draft: true
 date: 2017-07-12
 author: Matt
 categories:

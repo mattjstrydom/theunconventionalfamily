@@ -1,6 +1,5 @@
 ---
 title: 9 Usefull Travel Sites and Apps
-draft: true
 featured_image: /images/LandingPage.jpg
 lastmod: 2017-12-14
 layout: page

@@ -1,6 +1,5 @@
 ---
 title: Blog Page
-draft: true
 noindex: true
 layout: page
 ---

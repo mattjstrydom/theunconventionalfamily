@@ -1,6 +1,5 @@
 ---
 title: Swaziland - The land of colors and contrast
-draft: true
 date: 2017-08-31
 description: We visited Swaziland for a weekend and left enriched and happy!
 author: Matt

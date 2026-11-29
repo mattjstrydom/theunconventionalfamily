@@ -1,6 +1,5 @@
 ---
 title: The Travel Gear we use and trust
-draft: true
 description: Using the correct Travel Gear when travelling makes a huge difference! It can avoid frustration and allow you to enjoy your adventures and make amazing memories.
 featured_image: /images/TravelGear-1.jpg
 lastmod: 2019-10-29

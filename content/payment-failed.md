@@ -1,6 +1,5 @@
 ---
 title: Payment Failed
-draft: true
 noindex: true
 layout: page
 ---
