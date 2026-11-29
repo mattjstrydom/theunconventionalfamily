@@ -1,8 +1,7 @@
-﻿---
-title: "Burgers, Brews and Breathtaking views"
+---
+title: Burgers, Brews and Breathtaking views
+draft: true
 date: 2018-01-11
-lastmod: 2018-06-24
-featured_image: /images/YoutubeThumbnail.jpg
 author: Matt
 categories:
   - Africa
@@ -26,6 +25,8 @@ tags:
   - tzaneen
   - weiss
   - zwakala
+featured_image: /images/YoutubeThumbnail.jpg
+lastmod: 2018-06-24
 url: /burgers-brews-breathtaking-views/
 ---
 

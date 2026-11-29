@@ -1,8 +1,8 @@
-﻿---
+---
 title: 5 Ways to take home with you when you travel
+draft: true
 date: 2018-12-22
-description: "When we slow travel for longer periods, our kids do miss some of the familiar things from home. Here are 5 ways to take home with you when you travel."
-featured_image: /images/5WaysToTakeHomeWith.jpg
+description: When we slow travel for longer periods, our kids do miss some of the familiar things from home. Here are 5 ways to take home with you when you travel.
 author: Annél Strydom
 categories:
   - Family Travel
@@ -13,6 +13,7 @@ tags:
   - deezer
   - nord vpn
   - vpn
+featured_image: /images/5WaysToTakeHomeWith.jpg
 url: /5-ways-take-home-with-you/
 ---
 

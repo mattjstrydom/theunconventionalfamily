@@ -1,9 +1,8 @@
-﻿---
+---
 title: About the perfect little French town
+draft: true
 date: 2018-06-21
-lastmod: 2018-06-24
-description: "When we started planning our trip to Europe, Annél and I had this romantic idea about France. We dreamed about the perfect little french town, where nobody speaks anything but French"
-featured_image: /images/PerfectFrenchTown-3.jpg
+description: When we started planning our trip to Europe, Annél and I had this romantic idea about France. We dreamed about the perfect little french town, where nobody speaks anything but French
 author: Matt
 categories:
   - Destinations
@@ -22,6 +21,8 @@ tags:
   - special needs travel
   - travel
   - travel with kids
+featured_image: /images/PerfectFrenchTown-3.jpg
+lastmod: 2018-06-24
 url: /perfect-little-french-town/
 ---
 

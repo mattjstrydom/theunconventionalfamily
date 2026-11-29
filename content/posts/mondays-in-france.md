@@ -1,8 +1,8 @@
-﻿---
+---
 title: Mondays in France
+draft: true
 date: 2018-06-25
 description: A new (old) experience for us is Mondays in France. I remember when I was young how shops in our town would close for lunch every day
-featured_image: /images/MondaysinFrance.jpg
 author: Matt
 categories:
   - Destinations
@@ -15,6 +15,7 @@ tags:
   - french lifestyle
   - mondays in france
   - slower pace
+featured_image: /images/MondaysinFrance.jpg
 url: /mondays-in-france/
 ---
 

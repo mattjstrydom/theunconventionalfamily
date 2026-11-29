@@ -1,8 +1,8 @@
-﻿---
-title: "Our most unconventional \"pet sit\" so far!"
+---
+title: Our most unconventional "pet sit" so far!
+draft: true
 date: 2019-01-05
-description: "Our latest house sit included looking after two dogs and two cats but also the most unconventional pet so far!"
-featured_image: /images/Brian-Cover-1.jpg
+description: Our latest house sit included looking after two dogs and two cats but also the most unconventional pet so far!
 author: Annél Strydom
 categories:
   - Destinations
@@ -19,6 +19,7 @@ tags:
   - pet sit
   - snail
   - unconventional
+featured_image: /images/Brian-Cover-1.jpg
 url: /most-unconventional-pet-sit/
 ---
 

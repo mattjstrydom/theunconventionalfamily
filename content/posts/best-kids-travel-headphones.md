@@ -1,9 +1,8 @@
-﻿---
+---
 title: The best travel headphones for kids
+draft: true
 date: 2018-07-05
-lastmod: 2018-11-14
 description: When we started planning our 3 month trip to Europe we wanted to buy our kids good travel headphones. Here's why we went with this brand.
-featured_image: /images/Headphones-1.jpg
 author: Matt
 categories:
   - Travel Gear
@@ -11,6 +10,8 @@ tags:
   - headphones
   - lilgadgets
   - travel gear
+featured_image: /images/Headphones-1.jpg
+lastmod: 2018-11-14
 url: /best-kids-travel-headphones/
 ---
 

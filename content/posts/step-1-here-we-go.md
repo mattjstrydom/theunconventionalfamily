@@ -1,8 +1,7 @@
-﻿---
-title: "Step 1 - here we go!"
+---
+title: Step 1 - here we go!
+draft: true
 date: 2017-07-12
-lastmod: 2017-09-20
-featured_image: /images/UNFamilyDHA1-3.jpg
 author: Matt
 categories:
   - Family Life
@@ -11,6 +10,8 @@ tags:
   - family time
   - first step
   - travel admin
+featured_image: /images/UNFamilyDHA1-3.jpg
+lastmod: 2017-09-20
 url: /step-1-here-we-go/
 ---
 

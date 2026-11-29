@@ -1,9 +1,8 @@
-﻿---
+---
 title: A month to go and a million things to do
+draft: true
 date: 2018-05-14
-lastmod: 2018-05-15
-description: "After years of dreaming and months of planning, the time has come where we only have a month to go and a million things to do before our next adventure starts! In mid June we'll be off to Europe for 3 months."
-featured_image: /images/1Month-1.jpg
+description: After years of dreaming and months of planning, the time has come where we only have a month to go and a million things to do before our next adventure starts! In mid June we'll be off to Europe for 3 months.
 author: Matt
 categories:
   - Family Travel
@@ -17,6 +16,8 @@ tags:
   - familytravel
   - france
   - netherlands
+featured_image: /images/1Month-1.jpg
+lastmod: 2018-05-15
 url: /month-to-go-million-things-to-do/
 ---
 

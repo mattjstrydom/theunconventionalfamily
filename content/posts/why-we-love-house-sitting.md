@@ -1,7 +1,7 @@
-﻿---
+---
 title: Why we love House Sitting
+draft: true
 date: 2019-10-31
-featured_image: /images/HouseSittingPostFeature.jpg
 author: Matt
 categories:
   - House Sitting
@@ -10,6 +10,7 @@ tags:
   - house sitting
   - travel
   - travel with kids
+featured_image: /images/HouseSittingPostFeature.jpg
 url: /why-we-love-house-sitting/
 ---
 

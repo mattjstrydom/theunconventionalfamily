@@ -1,13 +1,14 @@
-﻿---
-title: "Travelling together - and apart!"
+---
+title: Travelling together - and apart!
+draft: true
 date: 2017-08-13
-description: "Recently, we've decided that we want to make a change - a rather big one - and start to travel more as a family."
-featured_image: /images/Greece.jpg
+description: Recently, we've decided that we want to make a change - a rather big one - and start to travel more as a family.
 author: Annél Strydom
 categories:
   - Family Travel
   - Special Needs Travel
   - Trip Planning
+featured_image: /images/Greece.jpg
 url: /travelling-together-apart/
 ---
 

@@ -1,8 +1,7 @@
-﻿---
+---
 title: Kaapsche Hoop
+draft: true
 date: 2017-09-20
-lastmod: 2018-06-24
-featured_image: /images/Kaapsche-Hoop-Thumb.jpg
 author: Matt
 categories:
   - Africa
@@ -14,6 +13,8 @@ tags:
   - drone
   - kaapsche hoop
   - youtube
+featured_image: /images/Kaapsche-Hoop-Thumb.jpg
+lastmod: 2018-06-24
 url: /kaapsche-hoop/
 ---
 

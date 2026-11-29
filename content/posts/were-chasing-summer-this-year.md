@@ -1,9 +1,8 @@
-﻿---
+---
 title: We're chasing summer this year
+draft: true
 date: 2018-03-25
-lastmod: 2018-06-24
-description: "You would think that after a scorching Lowveld summer in Nelspruit we would be heading to somewhere with snow. You would be wrong. Sticking with our \"unconventionalility\" we are chasing summer this year!"
-featured_image: /images/ChasingSummerBlog.jpg
+description: You would think that after a scorching Lowveld summer in Nelspruit we would be heading to somewhere with snow. You would be wrong. Sticking with our "unconventionalility" we are chasing summer this year!
 author: Matt
 categories:
   - Europe
@@ -22,6 +21,8 @@ tags:
   - loire
   - special needs
   - travel
+featured_image: /images/ChasingSummerBlog.jpg
+lastmod: 2018-06-24
 url: /were-chasing-summer-this-year/
 ---
 

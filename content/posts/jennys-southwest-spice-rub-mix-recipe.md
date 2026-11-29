@@ -1,12 +1,13 @@
-﻿---
+---
 title: Jenny's SouthWest Spice (Rub) Mix Recipe
+draft: true
 date: 2019-11-29
-description: "During our house sit in Royal Oak, close to Detroit in Michigan, the owner Jenny, left a bottle of homemade South-Western Rub."
-featured_image: /images/JennysSpiceRub.jpg
+description: During our house sit in Royal Oak, close to Detroit in Michigan, the owner Jenny, left a bottle of homemade South-Western Rub.
 author: Matt
 categories:
   - Food
   - Recipes
+featured_image: /images/JennysSpiceRub.jpg
 url: /jennys-southwest-spice-rub-mix-recipe/
 ---
 

@@ -1,9 +1,8 @@
-﻿---
+---
 title: 4 Things not to miss in Mauritius
+draft: true
 date: 2018-12-21
-lastmod: 2019-02-18
-description: "We love Mauritius! We love the people, the vibe and the food. We've put together a short list of 4 things not to miss in Mauritius."
-featured_image: /images/4ThingsMauritius-1.jpg
+description: We love Mauritius! We love the people, the vibe and the food. We've put together a short list of 4 things not to miss in Mauritius.
 author: Annél Strydom
 categories:
   - Africa
@@ -20,6 +19,8 @@ tags:
   - quatre bornes
   - street food
   - taxi
+featured_image: /images/4ThingsMauritius-1.jpg
+lastmod: 2019-02-18
 url: /4-things-not-to-miss-in-mauritius/
 ---
 

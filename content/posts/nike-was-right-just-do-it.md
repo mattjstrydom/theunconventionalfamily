@@ -1,9 +1,8 @@
-﻿---
-title: "Nike was right, just do it!"
+---
+title: Nike was right, just do it!
+draft: true
 date: 2018-02-02
-lastmod: 2018-02-03
-description: "If there's one thing we've learnt in the last 7 years, it's that Nike was right, just do it!"
-featured_image: /images/JustdoItBlog.jpg
+description: If there's one thing we've learnt in the last 7 years, it's that Nike was right, just do it!
 author: Matt
 categories:
   - Family Life
@@ -13,6 +12,8 @@ tags:
   - make the decision
   - say no to procrastination
   - theunconventionalfamily
+featured_image: /images/JustdoItBlog.jpg
+lastmod: 2018-02-03
 url: /nike-was-right-just-do-it/
 ---
 

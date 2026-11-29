@@ -1,9 +1,8 @@
-﻿---
+---
 title: Swaziland - The land of colors and contrast
+draft: true
 date: 2017-08-31
-lastmod: 2018-06-24
-description: "We visited Swaziland for a weekend and left enriched and happy!"
-featured_image: /images/SwazilandFeatured.jpg
+description: We visited Swaziland for a weekend and left enriched and happy!
 author: Matt
 categories:
   - Africa
@@ -15,6 +14,8 @@ tags:
   - family
   - swaziland
   - travel
+featured_image: /images/SwazilandFeatured.jpg
+lastmod: 2018-06-24
 url: /swaziland-the-land-of-colors-and-contrast/
 ---
 

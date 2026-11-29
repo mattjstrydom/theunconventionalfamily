@@ -1,8 +1,8 @@
-﻿---
+---
 title: Our South African Camper Holiday
+draft: true
 date: 2018-08-02
-description: "We recently hit the road again for a short camper holiday, this time it was a South African Camper Holiday."
-featured_image: /images/SACamperBlog.jpg
+description: We recently hit the road again for a short camper holiday, this time it was a South African Camper Holiday.
 author: Matt
 categories:
   - Africa
@@ -16,6 +16,7 @@ tags:
   - camper
   - holiday
   - south africa
+featured_image: /images/SACamperBlog.jpg
 url: /our-south-african-camper-holiday/
 ---
 

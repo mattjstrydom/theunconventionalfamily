@@ -1,9 +1,8 @@
-﻿---
+---
 title: Local Summer Evening Market in Dordogne – France
+draft: true
 date: 2018-07-12
-lastmod: 2018-07-26
-description: "As a travelling family, we’re always on the lookout for an affordable trip to explore the area we stay in. We read about the evening markets in France, which are popular under locals and tourists, and usually comes with great food, atmosphere and local live music. We absolutely loved the evening market in Audrix."
-featured_image: /images/Post-Cover1.jpg
+description: As a travelling family, we’re always on the lookout for an affordable trip to explore the area we stay in. We read about the evening markets in France, which are popular under locals and tourists, and usually comes with great food, atmosphere and local live music. We absolutely loved the evening market in Audrix.
 author: Annél Strydom
 categories:
   - Destinations
@@ -29,6 +28,8 @@ tags:
   - market
   - nocturne
   - Wine
+featured_image: /images/Post-Cover1.jpg
+lastmod: 2018-07-26
 url: /summer-evening-market-in-dordogne/
 ---
 
