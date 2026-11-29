@@ -630,3 +630,7 @@ h1, h2, h3, h4, h5, h6 { font-family: 'Open Sans', Arial, sans-serif; color: var
 .tuf-form button[disabled] { opacity: .6; cursor: not-allowed; }
 .tuf-form__note { font-size: 13px; color: var(--muted); margin-top: 10px; }
 .tuf-img-centre { display: block; margin: 0 auto 20px; max-width: 100%; height: auto; }
+
+.tuf-gallery { display: flex; gap: 12px; flex-wrap: wrap; margin: 20px 0; }
+.tuf-gallery img { width: calc(33.333% - 8px); height: auto; }
+.tuf-download-thumb { display: block; width: 186px; height: auto; margin: 0 auto 20px; }

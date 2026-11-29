@@ -2,6 +2,14 @@
 <div class="page-content">
   <div class="main-col">
     {{ partial "breadcrumb.html" . }}
+    {{ if eq .Layout "page" }}
+    <article class="page-single">
+      <h1 class="page-title">{{ .Title }}</h1>
+      <div class="entry-content">
+        {{ .Content }}
+      </div>
+    </article>
+    {{ else }}
     <article class="post-single">
       <header class="post-header">
         {{ with .Params.categories }}
@@ -51,6 +59,7 @@
         {{ end }}
       </div>
     </div>
+    {{ end }}
     {{ end }}
   </div>
   {{ partial "sidebar.html" . }}
